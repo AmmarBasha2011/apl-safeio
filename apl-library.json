@@ -1,20 +1,20 @@
 {
-  "name": "safeio",
-  "package": "safeIO",
-  "version": "1.0.0",
-  "title": "مكتبة safeio — مكتبة safeIO للغة APL للغة APL",
-  "description": "مكتبة safeIO للغة APL. كلمات عربية للغة APL تلف حزمة safeIO.",
-  "entry": "safeio_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "safeIO"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "safeio"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-safeio"
+ "name": "safeio",
+ "package": "safeIO",
+ "version": "1.0.0",
+ "title": "مكتبة safeio للغة APL",
+ "description": "مكتبة safeIO للغة APL. كلمات عربية للغة APL تلف حزمة safeIO.",
+ "entry": "safeio_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "safeIO"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "safeio"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-safeio"
 }
