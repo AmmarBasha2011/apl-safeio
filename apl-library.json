@@ -3,7 +3,7 @@
  "package": "safeIO",
  "version": "1.0.0",
  "title": "مكتبة safeio للغة APL",
- "description": "مكتبة safeIO للغة APL. كلمات عربية للغة APL تلف حزمة safeIO.",
+ "description": "كتابة الملفات بأمان من خيوط متعددة بأسماء عربية: JSON والقفل.",
  "entry": "safeio_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
